@@ -73,7 +73,6 @@ int average = 0;
  average = average/10;
  Serial.println(average);
  TickInterval = average;
-//might use
 
 }
 
